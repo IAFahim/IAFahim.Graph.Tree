@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Graph.Tree/IAFahim.Graph.Tree.csproj" />
+  </Folder>
+  <Folder Name="/src/IAFahim.Graph.Tree/" />
+  <Folder Name="/src/IAFahim.Graph.Tree/src-deps/">
+    <Project Path="src/IAFahim.Graph.Tree/src-deps/IAFahim.DS.SegmentTree/IAFahim.DS.SegmentTree.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="src-deps/IAFahim.DS.SegmentTree/IAFahim.DS.SegmentTree.csproj" /></ItemGroup></Project>
